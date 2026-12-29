@@ -2,8 +2,9 @@
  * NYE Quiz answer sheet: Google Apps Script backend.
  *
  * Setup (once):
- * 1. Create a new Google Sheet. Extensions > Apps Script. Delete what's there and paste this whole file.
+ * 1. Open the "NYE Quiz 2026 – Answers" Google Sheet. Extensions > Apps Script. Delete what's there and paste this whole file.
  * 2. Run the "setup" function once (pick it in the toolbar, press Run, allow the permissions).
+ *    The Sheet's tabs are already made, so this mainly asks Google for permission.
  * 3. Deploy > New deployment > type "Web app". Execute as: Me. Who has access: Anyone. Deploy.
  * 4. Copy the Web app URL into quiz/config.js (scriptUrl).
  *
@@ -18,8 +19,10 @@ var SCORES = 'Scores';
 function setup() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
   var c = ss.getSheetByName(CONTROL) || ss.insertSheet(CONTROL);
-  c.getRange('A1:B1').setValues([['Answers locked', false]]);
-  c.getRange('B1').insertCheckboxes();
+  if (c.getRange('A1').getValue() === '') {
+    c.getRange('A1:B1').setValues([['Answers locked', false]]);
+    c.getRange('B1').insertCheckboxes();
+  }
   c.getRange('A3').setValue('Tick B1 (or use the NYE Quiz menu) to lock everyone\'s answers.');
   var a = ss.getSheetByName(ANSWERS) || ss.insertSheet(ANSWERS);
   if (a.getLastRow() === 0) a.appendRow(['Team', 'PIN', 'Last saved']);

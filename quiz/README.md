@@ -6,8 +6,8 @@ Answers go into a Google Sheet through a small Google Apps Script (free).
 
 ## One-time setup (about 5 minutes)
 
-1. Make a new Google Sheet, e.g. "NYE Quiz Answers".
-2. In the Sheet: **Extensions › Apps Script**. Delete the sample code, paste in everything from `apps-script/Code.gs`, and save.
+1. The Google Sheet is already made: **NYE Quiz 2026 – Answers** in your Drive, with Control, Answers, Answer key, Scores and Check tabs.
+2. In that Sheet: **Extensions › Apps Script**. Delete the sample code, paste in everything from `apps-script/Code.gs`, and save.
 3. Pick **setup** in the function list at the top and press **Run**. Google will ask for permission; allow it (it only uses this Sheet).
 4. **Deploy › New deployment**, choose **Web app**:
    - Execute as: **Me**
