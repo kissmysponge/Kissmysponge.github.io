@@ -2,7 +2,7 @@
 // scriptUrl: paste the Web app URL from Google Apps Script (Deploy > Manage deployments) between the quotes.
 window.QUIZ = {
   title: "Mrs Sponge's NYE Quiz 2026",
-  scriptUrl: "https://script.google.com/macros/s/AKfycbzsptcOPd5YSgJidYYAWog9BrqQmlT-icsV4tetnVSOBJxLWAjF43_Njq6h53Az_E_G/exec",
+  scriptUrl: "https://script.google.com/macros/s/AKfycbyP3RjVv3zA31UMuWlQmchI243kHCO4CtxIMWHkHpIlyM2qR24BJL0yb9_5U0F_PamN/exec",
   youtube: "",
 
   // One line per round. "questions" is how many answer boxes it gets.
